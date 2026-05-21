@@ -1,0 +1,3 @@
+opencv-python==4.10.1.26
+PyQt5==5.15.9
+numpy<2
